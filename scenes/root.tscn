@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bx7t3ecyv5qph"]
+
+[ext_resource type="PackedScene" uid="uid://dsyfep1odrxje" path="res://scenes/Main.tscn" id="1_twpsu"]
+[ext_resource type="PackedScene" uid="uid://6lwxv6nfd44s" path="res://scenes/player.tscn" id="2_lrqlo"]
+
+[node name="Root" unique_id=918599496 instance=ExtResource("1_twpsu")]
+
+[node name="Player2" parent="." index="0" unique_id=1931335517 instance=ExtResource("2_lrqlo")]
+position = Vector2(172, 234)
+script = null
+
+[node name="Player" parent="." index="4" unique_id=1931335517]
+script = null
